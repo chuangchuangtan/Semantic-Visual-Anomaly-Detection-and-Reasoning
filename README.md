@@ -7,6 +7,7 @@ This repository contains the code, dataset interface, training-data conversion s
 ---
 ## 📰 News
 
+- [2026-12] 🤗 We release the **AnomReasonor** models on Hugging Face (Qwen2.5-VL-7B-Instruct LoRA adapters for the Table 1 / Table 2 settings). [[Hugging Face](https://huggingface.co/tancc/AnomReasonor)]
 - [2026-04] 🎉 We release the **AnomReason** dataset. [[Download link](https://drive.google.com/drive/folders/1jsDFvnJkKrl2cr2cWDhj3K_exzh9W8ey?usp=sharing)]
 - [2026-04] 🚀 We release the code for **AnomAgent**.
 - [2026-04] 📊 We introduce a new semantic matching metric: **SemAP** and **SemF1**.
@@ -60,6 +61,23 @@ Each anomaly is represented as a structured quadruple:
 }
 ```
 
+
+
+---
+
+## Models: AnomReasonor
+
+We release **AnomReasonor**, Qwen2.5-VL-7B-Instruct LoRA adapters fine-tuned for semantic
+anomaly detection and reasoning in AI-generated images, on Hugging Face:
+
+🤗 [**tancc/AnomReasonor**](https://huggingface.co/tancc/AnomReasonor)
+
+- `Table1_AnomReasonor/` — LoRA adapter for the single-question anomaly-detection setting (Table 1), including training annotations
+- `Table2_AnomReasonor/` — LoRA adapter for the two-question setting on real + AI-generated images (Table 2), including training annotations
+- `train_code/` — cleaned-up Qwen2.5-VL LoRA fine-tuning code
+
+The model weights and annotations are released under **CC BY-NC 4.0** (non-commercial research use only);
+the training code is **Apache-2.0**. Usage details are in the Hugging Face model cards.
 
 
 ---
